@@ -1,8 +1,8 @@
 import { Router } from "express";
-import { getTest } from "../controllers/testController";
+import { getPokemon } from "../controllers/pokemonsController";
 
 const router = Router()
 
-router.get('/test', getTest)
+router.get('/pokemon/:id', getPokemon)
 
 export default router

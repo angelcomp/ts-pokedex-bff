@@ -14,8 +14,8 @@ datasource db {
 }
 
 model Pokemon {
-  id String @id @default(cuid())
-  externalId Int @unique
+  internalId String @id @default(cuid())
+  id Int @unique
   name String
   types String
   sprite String

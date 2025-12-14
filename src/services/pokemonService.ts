@@ -24,10 +24,12 @@ export const fetchedPokemonData = async (id: string): Promise<IPokemon> => {
     const pokemon = {
       name: pokeResponse.name,
       id: pokeResponse.id,
-              sprite: response.data.sprites.other['official-artwork'].front_default,
+      sprite: response.data.sprites.other['official-artwork'].front_default,
       height: pokeResponse.height,
       weight: pokeResponse.weight,
-      stats: pokeResponse.stats.map((item: IPokemonStats) => `${item.stat.name}: ${item.base_stat}`).join(', '),
+      stats: pokeResponse.stats
+        .map((item: IPokemonStats) => `${item.stat.name}: ${item.base_stat}`)
+        .join(', '),
       types: pokeResponse.types
         .map((item: { type: { name: string } }) => item.type.name)
         .join(', '),

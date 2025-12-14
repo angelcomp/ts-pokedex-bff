@@ -24,3 +24,16 @@ model Pokemon {
   weight Int
   abilities String
 }
+
+model Berry {
+  internalId String @id @default(cuid())
+  id Int @unique
+  name String
+  flavors String
+  firmness String
+  giftType String
+  size Int
+  smoothness Int
+  soilDryness Int
+  giftPower Int
+}

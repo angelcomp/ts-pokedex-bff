@@ -1,13 +1,13 @@
 export interface IPokemon {
-  internalId?: String
-  id: Number
-  name: String
-  types: String
-  sprite: String
-  stats: String
-  height: Number
-  weight: Number
-  abilities: String
+  internalId?: string
+  id: number
+  name: string
+  types: string
+  sprite: string
+  stats: string
+  height: number
+  weight: number
+  abilities: string
 }
 
 export interface IPokemonResponse {
